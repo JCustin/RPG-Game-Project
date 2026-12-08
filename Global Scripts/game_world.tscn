@@ -12,6 +12,7 @@
 [ext_resource type="Script" uid="uid://btjmq8k72y36i" path="res://Manager Componenets/enemy_turn_logic_manager.gd" id="9_3c3bi"]
 [ext_resource type="Texture2D" uid="uid://cyfqg8fyrfr48" path="res://WIP ART/Environment/Moon/Moon2.png" id="9_4fqxq"]
 [ext_resource type="Script" uid="uid://c80icxx07pff8" path="res://Manager Componenets/battle_logic_manager.gd" id="9_ucdsi"]
+[ext_resource type="Script" uid="uid://c0icv4ecmt62s" path="res://Manager Componenets/Combat Manager/Target_Selection_Logic.gd" id="10_xadv5"]
 [ext_resource type="PackedScene" uid="uid://dh10jw4pi0brh" path="res://Assets/Levels/jungle_sample_level_1.tscn" id="11_1wpbt"]
 [ext_resource type="Script" uid="uid://bm5tj6g86lrjk" path="res://Manager Componenets/Camera_Manager.gd" id="13_4fqxq"]
 
@@ -162,10 +163,16 @@ enemy_turn_logic = NodePath("Enemy Turn Logic")
 combat_menu = NodePath("../Combat UI/SubViewport/Battle_Text_Container/Actions_Container")
 skill_item_list = NodePath("../Combat UI/SubViewport/Skill_Item_List")
 
-[node name="Player Turn Logic" type="Node" parent="Combat Manager/Battle Logic" unique_id=1184715300 node_paths=PackedStringArray("skill_item_list", "combat_menu")]
+[node name="Player Turn Logic" type="Node" parent="Combat Manager/Battle Logic" unique_id=1184715300 node_paths=PackedStringArray("skill_item_list", "combat_menu", "targeting_logic")]
 script = ExtResource("8_1wpbt")
 skill_item_list = NodePath("../../Combat UI/SubViewport/Skill_Item_List")
 combat_menu = NodePath("../../Combat UI/SubViewport/Battle_Text_Container/Actions_Container")
+targeting_logic = NodePath("Target Selection")
+
+[node name="Basic Attack" type="Node" parent="Combat Manager/Battle Logic/Player Turn Logic" unique_id=1512879795]
+
+[node name="Target Selection" type="Node" parent="Combat Manager/Battle Logic/Player Turn Logic" unique_id=908136695]
+script = ExtResource("10_xadv5")
 
 [node name="Enemy Turn Logic" type="Node" parent="Combat Manager/Battle Logic" unique_id=887012893]
 script = ExtResource("9_3c3bi")
