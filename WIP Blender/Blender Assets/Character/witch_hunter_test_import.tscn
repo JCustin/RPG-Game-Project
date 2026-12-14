@@ -102,5 +102,5 @@ shadow_mesh = SubResource("ArrayMesh_oq2ue")
 
 [node name="Witch_Hunter_TestImport" unique_id=1597426918 instance=ExtResource("1_k6y5b")]
 
-[node name="CHARACTER" parent="." index="0" unique_id=1812569487]
+[node name="CHARACTER" parent="." index="0" unique_id=1585968414]
 mesh = SubResource("ArrayMesh_rauxy")

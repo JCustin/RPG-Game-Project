@@ -8,23 +8,23 @@ backface_collision = true
 
 [node name="Jungle_Sample_Level1" unique_id=926924751 instance=ExtResource("1_dvj4x")]
 
-[node name="Floor Collison2 " parent="." index="1" unique_id=905468139]
+[node name="Floor Collison2 " parent="." index="1" unique_id=98152505]
 transform = Transform3D(-18.420618, 0, 0, 0, -18.420618, 0, 0, 0, -18.420618, 5.6276426, 0.43522453, -4.3802977)
 collision_layer = 4
 
-[node name="CollisionShape3D" parent="Floor Collison2 " index="0" unique_id=1196832000]
+[node name="CollisionShape3D" parent="Floor Collison2 " index="0" unique_id=311383104]
 shape = SubResource("ConcavePolygonShape3D_dvj4x")
 
-[node name="Character Reference" parent="." index="2" unique_id=1135569116]
+[node name="Character Reference" parent="." index="2" unique_id=645684582]
 visible = false
 
-[node name="Right Bridge Collision " parent="." index="6" unique_id=242155350]
+[node name="Right Bridge Collision " parent="." index="6" unique_id=364989160]
 collision_layer = 4
 
-[node name="Left Bridge Collision " parent="." index="7" unique_id=489468605]
+[node name="Left Bridge Collision " parent="." index="7" unique_id=924632954]
 collision_layer = 4
 
-[node name="Bridge Collision " parent="." index="8" unique_id=1020573392]
+[node name="Bridge Collision " parent="." index="8" unique_id=171700897]
 collision_layer = 4
 
 [node name="Sun" type="DirectionalLight3D" parent="." index="14" unique_id=1289030693]

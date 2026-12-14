@@ -4,26 +4,26 @@
 
 [node name="Riverbed__Experiment2" unique_id=888708146 instance=ExtResource("1_wdgy7")]
 
-[node name="StaticBody3D" parent="Stairway " parent_id_path=PackedInt32Array(1516417322) index="0" unique_id=1584175245]
+[node name="StaticBody3D" parent="Stairway " parent_id_path=PackedInt32Array(1919812038) index="0" unique_id=1384220036]
 collision_layer = 4
 
-[node name="StaticBody3D" parent="Riverbed " parent_id_path=PackedInt32Array(1058561493) index="0" unique_id=172241081]
+[node name="StaticBody3D" parent="Riverbed " parent_id_path=PackedInt32Array(381073324) index="0" unique_id=1480942317]
 collision_layer = 4
 
-[node name="StaticBody3D" parent="Water " parent_id_path=PackedInt32Array(892213102) index="0" unique_id=2031375602]
+[node name="StaticBody3D" parent="Water " parent_id_path=PackedInt32Array(150106835) index="0" unique_id=507925142]
 collision_layer = 4
 
-[node name="StaticBody3D" parent="Foundation " parent_id_path=PackedInt32Array(1521797429) index="0" unique_id=2044817104]
+[node name="StaticBody3D" parent="Foundation " parent_id_path=PackedInt32Array(383242934) index="0" unique_id=1280989849]
 collision_layer = 4
 
-[node name="StaticBody3D" parent="Hills " parent_id_path=PackedInt32Array(2132097974) index="0" unique_id=721608642]
+[node name="StaticBody3D" parent="Hills " parent_id_path=PackedInt32Array(2087160787) index="0" unique_id=1472008558]
 collision_layer = 4
 
-[node name="Bridge " parent="." index="7" unique_id=283586810]
+[node name="Bridge " parent="." index="7" unique_id=2095319201]
 collision_layer = 4
 
-[node name="StaticBody3D" parent="Tower " parent_id_path=PackedInt32Array(311749367) index="0" unique_id=366287559]
+[node name="StaticBody3D" parent="Tower " parent_id_path=PackedInt32Array(694040749) index="0" unique_id=410992994]
 collision_layer = 4
 
-[node name="StaticBody3D" parent="Tower Walkway " parent_id_path=PackedInt32Array(1525059849) index="0" unique_id=1268839109]
+[node name="StaticBody3D" parent="Tower Walkway " parent_id_path=PackedInt32Array(420888523) index="0" unique_id=606641560]
 collision_layer = 4

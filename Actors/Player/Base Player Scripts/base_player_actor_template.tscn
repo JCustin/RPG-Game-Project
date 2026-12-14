@@ -9,8 +9,6 @@
 
 [sub_resource type="Resource" id="Resource_8iki8"]
 script = ExtResource("2_7rycg")
-HP = 3
-wrath_generation = 1
 movement_speed = 10
 metadata/_custom_type_script = "uid://dw0u6d0cepr4l"
 
@@ -126,12 +124,12 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_1te2c")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Idle",
 "speed": 8.0
 }, {
 "frames": [],
-"loop": true,
+"loop": 1,
 "name": &"Walk East",
 "speed": 8.0
 }, {
@@ -148,7 +146,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_gqnfd")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Walk North",
 "speed": 8.0
 }, {
@@ -165,12 +163,12 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_logsl")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Walk South",
 "speed": 8.0
 }, {
 "frames": [],
-"loop": true,
+"loop": 1,
 "name": &"Walk West",
 "speed": 8.0
 }]

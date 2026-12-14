@@ -39,5 +39,5 @@ shadow_mesh = SubResource("ArrayMesh_7rbe4")
 
 [node name="Hut01" unique_id=1367527632 instance=ExtResource("1_w0j3n")]
 
-[node name="Hut Mesh" parent="." index="0" unique_id=509966710]
+[node name="Hut Mesh" parent="." index="0" unique_id=686582912]
 mesh = SubResource("ArrayMesh_4xhdi")

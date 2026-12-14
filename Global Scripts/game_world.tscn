@@ -32,7 +32,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.19571507, 0)
 
 [node name="Main_Camera" type="Camera3D" parent="Actor Manager/Player Actors/base_player_actor" unique_id=1977171488]
 unique_name_in_owner = true
-transform = Transform3D(1, 0, 0, 0, 0.73600256, 0.67697877, 0, -0.67697877, 0.73600256, -0.02240014, 1.6904237, 1.5266125)
+transform = Transform3D(1, 0, 0, 0, 0.6510983, 0.7589934, 0, -0.7589934, 0.6510983, -0.02240014, 1.4520018, 1.2042514)
 far = 90000.0
 script = SubResource("GDScript_3c3bi")
 

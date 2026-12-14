@@ -20,7 +20,7 @@ func set_target_from_target_list(index : int) -> void:
 		stop_highlighting_target()
 		
 	current_target = target_list[index]
-	highlight_target()
+	call_deferred("highlight_target")
 
 func stop_highlighting_target():
 	tween.stop()
@@ -35,8 +35,9 @@ func highlight_target():
 	tween.tween_property(current_target.sprite, "modulate", Color("ff0000"), 0.50)
 	tween.tween_property(current_target.sprite, "modulate", Color("ffffff"), 0.50)
 
-func target_selected():
+func select_target():
 	target_selected_for_action.emit(current_target)
+	target_mode_active = false
 
 func switch_targets(increment_index_value : int) -> void:
 	var target_list_size : int = target_list.size()
@@ -68,9 +69,8 @@ func _input(event: InputEvent) -> void:
 			if event.is_action_pressed("Exit_GUI"):
 				stop_targeting_mode()
 				
-			#if event.is_action_pressed("ui_accept"):
-				#attack_target_and_stop_targeting_mode()
-				
+			if event.is_action_pressed("ui_accept"):
+				select_target()
 
 func stop_targeting_mode():
 	stop_highlighting_target()

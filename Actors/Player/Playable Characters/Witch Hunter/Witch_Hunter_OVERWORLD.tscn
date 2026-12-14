@@ -78,7 +78,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_kcjm6")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Idle",
 "speed": 4.0
 }, {
@@ -92,12 +92,12 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_i0w88")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Idle Rear",
 "speed": 5.0
 }, {
 "frames": [],
-"loop": true,
+"loop": 1,
 "name": &"Walk East",
 "speed": 8.0
 }, {
@@ -114,7 +114,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_m5ahy")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Walk North",
 "speed": 6.0
 }, {
@@ -131,12 +131,12 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_16bru")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Walk South",
 "speed": 6.0
 }, {
 "frames": [],
-"loop": true,
+"loop": 1,
 "name": &"Walk West",
 "speed": 8.0
 }]

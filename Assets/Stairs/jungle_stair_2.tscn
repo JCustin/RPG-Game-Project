@@ -52,38 +52,38 @@ shadow_mesh = SubResource("ArrayMesh_abqe0")
 
 [node name="Jungle_Stair_Complete" unique_id=480764151 instance=ExtResource("1_ebxks")]
 
-[node name="Wall3 " parent="." index="0" unique_id=1087295182]
+[node name="Wall3 " parent="." index="0" unique_id=751633021]
 collision_layer = 4
 
-[node name="Cylinder" parent="." index="1" unique_id=1889847401]
+[node name="Cylinder" parent="." index="1" unique_id=1261823197]
 mesh = SubResource("ArrayMesh_81jxj")
 
-[node name="Stair " parent="." index="3" unique_id=388238391]
+[node name="Stair " parent="." index="3" unique_id=555613524]
 collision_layer = 4
 
-[node name="Stairpillar " parent="." index="4" unique_id=1222684958]
+[node name="Stairpillar " parent="." index="4" unique_id=62954559]
 collision_layer = 4
 
-[node name="Stairpillar2 " parent="." index="5" unique_id=170443885]
+[node name="Stairpillar2 " parent="." index="5" unique_id=768778046]
 collision_layer = 4
 
-[node name="Foundation " parent="." index="6" unique_id=2007110192]
+[node name="Foundation " parent="." index="6" unique_id=77982245]
 collision_layer = 4
 
-[node name="Pillar " parent="." index="7" unique_id=2099844945]
+[node name="Pillar " parent="." index="7" unique_id=1884229438]
 collision_layer = 4
 
-[node name="Pillar2 " parent="." index="8" unique_id=818056216]
+[node name="Pillar2 " parent="." index="8" unique_id=1719485040]
 collision_layer = 4
 
-[node name="Wall " parent="." index="9" unique_id=185135131]
+[node name="Wall " parent="." index="9" unique_id=170814998]
 collision_layer = 4
 
-[node name="Wall2 " parent="." index="10" unique_id=1986956900]
+[node name="Wall2 " parent="." index="10" unique_id=1159712838]
 collision_layer = 4
 
-[node name="Pillarcorner " parent="." index="11" unique_id=1908682443]
+[node name="Pillarcorner " parent="." index="11" unique_id=1529500893]
 collision_layer = 4
 
-[node name="Pillarcorner3 " parent="." index="12" unique_id=506149278]
+[node name="Pillarcorner3 " parent="." index="12" unique_id=216712316]
 collision_layer = 4

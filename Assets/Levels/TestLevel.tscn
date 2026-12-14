@@ -32,13 +32,13 @@ shape = SubResource("ConcavePolygonShape3D_3rmn8")
 [node name="StaticBody3D" type="StaticBody3D" parent="." index="3" unique_id=320653262]
 collision_layer = 4
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Floor" parent_id_path=PackedInt32Array(1607738312) index="0" unique_id=790483691]
+[node name="StaticBody3D" type="StaticBody3D" parent="Floor" parent_id_path=PackedInt32Array(1033517226) index="0" unique_id=790483691]
 collision_layer = 4
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Floor/StaticBody3D" index="0" unique_id=1867291508]
 shape = SubResource("ConcavePolygonShape3D_2obj3")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Stairs" parent_id_path=PackedInt32Array(661670383) index="0" unique_id=484065662]
+[node name="StaticBody3D" type="StaticBody3D" parent="Stairs" parent_id_path=PackedInt32Array(1546575319) index="0" unique_id=484065662]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.08976257, -21.511456, 21.174)
 collision_layer = 4
 
@@ -46,7 +46,7 @@ collision_layer = 4
 transform = Transform3D(0.9999931, -0.0014402878, -0.0034545008, -0.0014402866, 0.7038233, -0.7103736, 0.0034545013, 0.71037364, 0.70381635, 0, 0, 0)
 shape = SubResource("CapsuleShape3D_2obj3")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Bridge" parent_id_path=PackedInt32Array(1394439803) index="0" unique_id=2532845]
+[node name="StaticBody3D" type="StaticBody3D" parent="Bridge" parent_id_path=PackedInt32Array(1402378096) index="0" unique_id=2532845]
 collision_layer = 4
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Bridge/StaticBody3D" index="0" unique_id=460188059]

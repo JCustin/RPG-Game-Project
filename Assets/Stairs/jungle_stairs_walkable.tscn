@@ -4,23 +4,23 @@
 
 [node name="Jungle_Stairs_walkable" unique_id=1034180694 instance=ExtResource("1_6owpa")]
 
-[node name="StairLeftCollision " parent="." index="0" unique_id=614713540]
+[node name="StairLeftCollision " parent="." index="0" unique_id=1210487389]
 collision_layer = 4
 
-[node name="Stair platform " parent="." index="1" unique_id=101138021]
+[node name="Stair platform " parent="." index="1" unique_id=15485628]
 collision_layer = 4
 
-[node name="Stair Back " parent="." index="2" unique_id=305020903]
+[node name="Stair Back " parent="." index="2" unique_id=125681159]
 collision_layer = 4
 
-[node name="Stair Wall " parent="." index="3" unique_id=1907404132]
+[node name="Stair Wall " parent="." index="3" unique_id=1753382425]
 collision_layer = 4
 
-[node name="Other Stair Wall " parent="." index="5" unique_id=1418499983]
+[node name="Other Stair Wall " parent="." index="5" unique_id=475540897]
 collision_layer = 4
 
-[node name="StairRightCollision " parent="." index="6" unique_id=720560495]
+[node name="StairRightCollision " parent="." index="6" unique_id=1075243620]
 collision_layer = 4
 
-[node name="StairLeftCollision2 " parent="." index="7" unique_id=1014947381]
+[node name="StairLeftCollision2 " parent="." index="7" unique_id=1729823788]
 collision_layer = 4

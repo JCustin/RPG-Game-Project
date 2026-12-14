@@ -14,34 +14,34 @@ size = Vector3(0.36, 14.538409, 0.954)
 
 [node name="Riverbed__Experiment" unique_id=1579827233 instance=ExtResource("1_r3g2s")]
 
-[node name="StaticBody3D" parent="Stairway " parent_id_path=PackedInt32Array(180365712) index="0" unique_id=1428535419]
+[node name="StaticBody3D" parent="Stairway " parent_id_path=PackedInt32Array(254027285) index="0" unique_id=1792870869]
 collision_layer = 4
 
-[node name="StaticBody3D" parent="Riverbed " parent_id_path=PackedInt32Array(1811874857) index="0" unique_id=47210038]
+[node name="StaticBody3D" parent="Riverbed " parent_id_path=PackedInt32Array(644613300) index="0" unique_id=2054002666]
 collision_layer = 4
 
-[node name="StaticBody3D" parent="Water " parent_id_path=PackedInt32Array(663703876) index="0" unique_id=812256733]
+[node name="StaticBody3D" parent="Water " parent_id_path=PackedInt32Array(442892403) index="0" unique_id=488326750]
 collision_layer = 4
 
-[node name="StaticBody3D" parent="Foundation " parent_id_path=PackedInt32Array(561028922) index="0" unique_id=846976245]
+[node name="StaticBody3D" parent="Foundation " parent_id_path=PackedInt32Array(843723988) index="0" unique_id=1124884883]
 collision_layer = 4
 
-[node name="Bridge " parent="." index="5" unique_id=1917712626]
+[node name="Bridge " parent="." index="5" unique_id=1541973797]
 transform = Transform3D(1.1627711, 0, 0, 0, 3.5488322, 0, 0, 0, 1.1627711, 12.142, -1.612, -17.858)
 
-[node name="StaticBody3D" parent="Bridge " index="0" unique_id=71707993]
+[node name="StaticBody3D" parent="Bridge " index="0" unique_id=195495167]
 collision_layer = 4
 
-[node name="CollisionShape3D" parent="Bridge /StaticBody3D" index="0" unique_id=476918694]
+[node name="CollisionShape3D" parent="Bridge /StaticBody3D" index="0" unique_id=1536029786]
 shape = SubResource("ConcavePolygonShape3D_ud0fs")
 
-[node name="StaticBody3D" parent="Hills " parent_id_path=PackedInt32Array(1113389201) index="0" unique_id=1124759425]
+[node name="StaticBody3D" parent="Hills " parent_id_path=PackedInt32Array(279144345) index="0" unique_id=1222710369]
 collision_layer = 4
 
-[node name="StaticBody3D" parent="Tower " parent_id_path=PackedInt32Array(730828917) index="0" unique_id=1981762813]
+[node name="StaticBody3D" parent="Tower " parent_id_path=PackedInt32Array(466055896) index="0" unique_id=1911158345]
 collision_layer = 4
 
-[node name="StaticBody3D" parent="Tower Walkway " parent_id_path=PackedInt32Array(1848503586) index="0" unique_id=1870837576]
+[node name="StaticBody3D" parent="Tower Walkway " parent_id_path=PackedInt32Array(1477078825) index="0" unique_id=699556372]
 collision_layer = 4
 
 [node name="Bridge Stair Walk" type="StaticBody3D" parent="." index="10" unique_id=687640376]
@@ -51,7 +51,7 @@ collision_layer = 4
 transform = Transform3D(0.57328266, -0.81873244, -0.032003872, 0.81915206, 0.57357645, 0, 0.018356668, -0.026216038, 0.99948776, 16.113604, -1.7194333, 12.783951)
 shape = SubResource("BoxShape3D_r3g2s")
 
-[node name="Stair platform " parent="." index="12" unique_id=67987359]
+[node name="Stair platform " parent="." index="12" unique_id=2053884775]
 collision_layer = 4
 
 [node name="Jungle_Stairs" parent="." index="16" unique_id=1403277860 instance=ExtResource("2_4rw6g")]
