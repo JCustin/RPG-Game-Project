@@ -1,4 +1,4 @@
-class_name skill_item_list_logic extends ItemList
+class_name skill_item_list_master_logic extends ItemList
 
 func open_list(imported_resource : actor_skill_pool_resource) -> void:
 	visible = true

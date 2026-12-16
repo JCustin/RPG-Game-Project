@@ -2,7 +2,8 @@
 
 [ext_resource type="Script" uid="uid://b4423pjoe0lv2" path="res://Actors/Player/Base Player Scripts/base_player_combatant.gd" id="1_e5nok"]
 
-[node name="base_player_combatant" type="StaticBody3D" unique_id=1048619396]
+[node name="base_player_combatant" type="StaticBody2D" unique_id=2012251007 node_paths=PackedStringArray("sprite")]
 script = ExtResource("1_e5nok")
+sprite = NodePath("Texture")
 
-[node name="Texture" type="AnimatedSprite3D" parent="." unique_id=1609261358]
+[node name="Texture" type="Sprite2D" parent="." unique_id=609734817]

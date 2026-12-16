@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dtxq4n85clyjn"]
+
+[ext_resource type="Script" uid="uid://da5df7odhbui0" path="res://Global Scripts/Map_Manager/map_manager_master_logic.gd" id="1_p87lt"]
+
+[node name="Map_Manager" type="Node" unique_id=2028332837]
+script = ExtResource("1_p87lt")

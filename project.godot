@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Haven"
-run/main_scene="uid://cpu2i88rllucx"
+run/main_scene="uid://cg18dv606t71b"
 config/features=PackedStringArray("4.8", "Forward Plus")
 run/max_fps=60
 config/icon="res://icon.svg"

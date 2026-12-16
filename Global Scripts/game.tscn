@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://cg18dv606t71b"]
+
+[ext_resource type="Script" uid="uid://bl06drc5wvb6p" path="res://Global Scripts/Actor_Manager/actor_manager_master_logic.gd" id="1_1biio"]
+[ext_resource type="Script" uid="uid://bwyryakeahh8o" path="res://Global Scripts/High_Game_Logic/game_master_logic.gd" id="1_5pg6l"]
+[ext_resource type="Script" uid="uid://c25jqh8tjyunp" path="res://Global Scripts/Overworld_Manager/overworld_manager_master_logic.gd" id="1_elcb8"]
+[ext_resource type="Script" uid="uid://da5df7odhbui0" path="res://Global Scripts/Map_Manager/map_manager_master_logic.gd" id="3_75cs2"]
+[ext_resource type="PackedScene" uid="uid://dmrarh2bkmlqj" path="res://Actors/Player/Playable Characters/Witch Hunter/Witch_Hunter_OVERWORLD.tscn" id="3_eykxe"]
+[ext_resource type="Script" uid="uid://bxlvwfpy88p32" path="res://Global Scripts/Combat_Manager/combat_manager_master_logic.gd" id="4_75cs2"]
+[ext_resource type="PackedScene" uid="uid://dpx0prdy4rscj" path="res://Actors/Enemy/Haven Enemies/Brute Hex/OVERWORLD_Brute_Hex.tscn" id="4_w6585"]
+[ext_resource type="PackedScene" uid="uid://dh10jw4pi0brh" path="res://Assets/Levels/jungle_sample_level_1.tscn" id="5_772jn"]
+
+[node name="Bulkhead" type="Node3D" unique_id=181135055]
+
+[node name="Game" type="Node" parent="." unique_id=542349270 node_paths=PackedStringArray("overworld_manager", "combat_manager")]
+script = ExtResource("1_5pg6l")
+overworld_manager = NodePath("Overworld_Manager")
+combat_manager = NodePath("Combat_Manager")
+
+[node name="Overworld_Manager" type="Node3D" parent="Game" unique_id=1414428891 node_paths=PackedStringArray("actor_manager", "combat_manager")]
+unique_name_in_owner = true
+script = ExtResource("1_elcb8")
+actor_manager = NodePath("Actor_Manager")
+combat_manager = NodePath("../Combat_Manager")
+
+[node name="Actor_Manager" type="Node" parent="Game/Overworld_Manager" unique_id=1532265617]
+unique_name_in_owner = true
+script = ExtResource("1_1biio")
+
+[node name="Witch_Hunter_OVERWORLD" parent="Game/Overworld_Manager/Actor_Manager" unique_id=623377371 instance=ExtResource("3_eykxe")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23697609, 0)
+
+[node name="Main_Camera" type="Camera3D" parent="Game/Overworld_Manager/Actor_Manager/Witch_Hunter_OVERWORLD" unique_id=2034700598]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 0.73433846, 0.67878354, 0, -0.67878354, 0.73433846, 0, 1.027592, 1.0987681)
+fov = 86.3
+
+[node name="Brute Hex" parent="Game/Overworld_Manager/Actor_Manager" unique_id=196334002 instance=ExtResource("4_w6585")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25883234, 4.5986004)
+
+[node name="Map_Manager" type="Node" parent="Game/Overworld_Manager" unique_id=2028332837]
+script = ExtResource("3_75cs2")
+
+[node name="Jungle_Sample_Level1" parent="Game/Overworld_Manager/Map_Manager" unique_id=926924751 instance=ExtResource("5_772jn")]
+
+[node name="Combat_Manager" type="Node3D" parent="Game" unique_id=564384605]
+script = ExtResource("4_75cs2")

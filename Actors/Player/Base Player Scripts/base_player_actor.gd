@@ -46,7 +46,7 @@ func _physics_process(delta: float) -> void:
 		velocity.x = move_toward(velocity.x, 0, stat_block.movement_speed)
 		velocity.z = move_toward(velocity.z, 0, stat_block.movement_speed)
 
-	if current_player_state != all_player_states.FIGHTING:
+	if movement_active == true:
 		move_and_slide()
 	
 # checks if body entered is an enemy_actor, and if so, combat shall start

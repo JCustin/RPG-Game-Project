@@ -3,20 +3,9 @@
 [ext_resource type="Script" uid="uid://b4423pjoe0lv2" path="res://Actors/Player/Base Player Scripts/base_player_combatant.gd" id="1_rwrpi"]
 [ext_resource type="Texture2D" uid="uid://bhh0eljy21qx" path="res://Actors/Player/Playable Characters/Witch Hunter/Art/BETA_WitchHunter_Combat_Idle.png" id="2_f5eyb"]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_h0xgp"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("2_f5eyb")
-}],
-"loop": 1,
-"name": &"default",
-"speed": 5.0
-}]
-
-[node name="base_player_combatant" type="StaticBody3D" unique_id=1048619396]
+[node name="base_player_combatant" type="StaticBody2D" unique_id=1822049389 node_paths=PackedStringArray("sprite")]
 script = ExtResource("1_rwrpi")
+sprite = NodePath("Texture")
 
-[node name="Texture" type="AnimatedSprite3D" parent="." unique_id=1609261358]
-layers = 2
-sprite_frames = SubResource("SpriteFrames_h0xgp")
+[node name="Texture" type="Sprite2D" parent="." unique_id=2046525509]
+texture = ExtResource("2_f5eyb")

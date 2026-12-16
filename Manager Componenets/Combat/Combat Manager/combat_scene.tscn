@@ -1,0 +1,137 @@
+[gd_scene format=3 uid="uid://dnry5cbblbn48"]
+
+[ext_resource type="Script" uid="uid://clrohsq1ott6g" path="res://Manager Componenets/Combat/Combat Room/combat_room_master_logic.gd" id="1_f1we7"]
+[ext_resource type="Script" uid="uid://ndl4t7ttt64o" path="res://Manager Componenets/Combat/Combat Manager/combat_scene_master_logic.gd" id="1_sm47a"]
+[ext_resource type="Theme" uid="uid://c74wl0ircaefw" path="res://Assets/UI/Combat UI/Themes/Action_Button_Theme.tres" id="2_rnogc"]
+[ext_resource type="Script" uid="uid://bcr01lvullfkk" path="res://Manager Componenets/Combat Manager/skill_item_list.gd" id="3_kfjg1"]
+[ext_resource type="Script" uid="uid://c80icxx07pff8" path="res://Manager Componenets/battle_logic_manager.gd" id="4_tfn7p"]
+[ext_resource type="Script" uid="uid://cmxjn61bu0wjv" path="res://Manager Componenets/player_turn_logic_manager.gd" id="5_sm47a"]
+[ext_resource type="Script" uid="uid://c0icv4ecmt62s" path="res://Manager Componenets/Combat Manager/Target_Selection_Logic.gd" id="6_c1myh"]
+[ext_resource type="Script" uid="uid://btjmq8k72y36i" path="res://Manager Componenets/enemy_turn_logic_manager.gd" id="7_tyg66"]
+[ext_resource type="Script" uid="uid://crxogrh31r5mu" path="res://Manager Componenets/Combat/Combat Manager/combat_controller.gd" id="8_3idtl"]
+
+[node name="Combat Scene" type="Node3D" unique_id=140374044]
+script = ExtResource("1_sm47a")
+
+[node name="Combat Room" type="Node3D" parent="." unique_id=1043524246]
+unique_name_in_owner = true
+transform = Transform3D(3.6754484, 0, 0, 0, 2.6951644, 0, 0, 0, 1, 0, 0, 0)
+script = ExtResource("1_f1we7")
+
+[node name="Player_Center_Position" type="Node3D" parent="Combat Room" unique_id=554112949]
+unique_name_in_owner = true
+transform = Transform3D(0.27207562, 0, 0, 0, 0.37103486, 0, 0, 0, 1, 0, 0.004087448, 5.5944824)
+
+[node name="Player_Right_Position" type="Node3D" parent="Combat Room" unique_id=274593603]
+unique_name_in_owner = true
+transform = Transform3D(0.27207562, 0, 0, 0, 0.37103486, 0, 0, 0, 1, 0.8557972, -0.34121704, 5.594269)
+
+[node name="Player_Left_Position" type="Node3D" parent="Combat Room" unique_id=1612648295]
+unique_name_in_owner = true
+transform = Transform3D(0.27207562, 0, 0, 0, 0.37103486, 0, 0, 0, 1, -0.54415125, 0.004087448, 5.594269)
+
+[node name="Enemy_Position" type="Node3D" parent="Combat Room" unique_id=1213899190]
+unique_name_in_owner = true
+transform = Transform3D(0.27207562, 0, 0, 0, 0.37103486, 0, 0, 0, 1, 0, -0.10329628, 3.2377472)
+
+[node name="Background" type="Sprite3D" parent="Combat Room" unique_id=254753422]
+unique_name_in_owner = true
+
+[node name="Combat UI" type="SubViewportContainer" parent="." unique_id=1624741980]
+unique_name_in_owner = true
+visible = false
+offset_right = 1200.0
+offset_bottom = 800.0
+
+[node name="SubViewport" type="SubViewport" parent="Combat UI" unique_id=325956078]
+handle_input_locally = false
+size = Vector2i(1800, 800)
+render_target_update_mode = 0
+
+[node name="Battle Camera" type="Camera3D" parent="Combat UI/SubViewport" unique_id=54086338]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.178249, 36.6795, 148.53899)
+fov = 73.5
+
+[node name="Battle_Text_Container" type="Control" parent="Combat UI/SubViewport" unique_id=2108652377]
+layout_mode = 3
+anchor_right = 0.24900001
+offset_right = -0.2000122
+offset_bottom = 40.0
+
+[node name="Battle_Text_Label" type="Label" parent="Combat UI/SubViewport/Battle_Text_Container" unique_id=1121194020]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.75600004
+offset_left = 2.0
+offset_top = -1.0
+offset_right = 0.2079773
+offset_bottom = 53.0
+text = "TEST TEXT"
+
+[node name="Actions_Container" type="VBoxContainer" parent="Combat UI/SubViewport/Battle_Text_Container" unique_id=351147883]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.008928572
+anchor_top = 9.925
+anchor_right = 0.605
+anchor_bottom = 16.225
+offset_top = -20.0
+offset_right = -0.040008545
+offset_bottom = 20.0
+grow_vertical = 2
+alignment = 1
+
+[node name="Attack_Button" type="Button" parent="Combat UI/SubViewport/Battle_Text_Container/Actions_Container" unique_id=1748861925]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("2_rnogc")
+text = "Attack"
+
+[node name="Skill_Button" type="Button" parent="Combat UI/SubViewport/Battle_Text_Container/Actions_Container" unique_id=264577315]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("2_rnogc")
+text = "Skill"
+
+[node name="Item_Button" type="Button" parent="Combat UI/SubViewport/Battle_Text_Container/Actions_Container" unique_id=554549587]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("2_rnogc")
+text = "Item"
+
+[node name="Flee_Button" type="Button" parent="Combat UI/SubViewport/Battle_Text_Container/Actions_Container" unique_id=288674620]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("2_rnogc")
+text = "Flee"
+
+[node name="Skill_Item_List" type="ItemList" parent="Combat UI/SubViewport" unique_id=1095735542]
+visible = false
+anchors_preset = -1
+anchor_left = 0.22800002
+anchor_top = 0.16625015
+anchor_right = 0.3298889
+anchor_bottom = 0.6435001
+offset_left = -0.4000244
+offset_top = -0.00012207031
+offset_right = 0.19995117
+offset_bottom = 0.19998169
+script = ExtResource("3_kfjg1")
+
+[node name="Battle Logic" type="Node" parent="." unique_id=1749588440]
+script = ExtResource("4_tfn7p")
+
+[node name="Player Turn Logic" type="Node" parent="Battle Logic" unique_id=298545727]
+script = ExtResource("5_sm47a")
+
+[node name="Basic Attack" type="Node" parent="Battle Logic/Player Turn Logic" unique_id=188827880]
+
+[node name="Target Selection" type="Node" parent="Battle Logic/Player Turn Logic" unique_id=1209500648]
+script = ExtResource("6_c1myh")
+
+[node name="Enemy Turn Logic" type="Node" parent="Battle Logic" unique_id=1265056482]
+script = ExtResource("7_tyg66")
+
+[node name="Combat Controller" type="Node" parent="Battle Logic" unique_id=1896080351]
+script = ExtResource("8_3idtl")

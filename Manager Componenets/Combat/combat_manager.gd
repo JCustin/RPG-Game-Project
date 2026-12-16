@@ -1,4 +1,4 @@
-class_name combat_manager extends Node
+class_name combat_manager2 extends Node
 
 # will receive signal from Actor Manager to initiate combat
 @export var actor_manager_component : actor_manager

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://1j6fpa4mqnn0"]
+
+[ext_resource type="Script" uid="uid://bl06drc5wvb6p" path="res://Global Scripts/Actor_Manager/actor_manager_master_logic.gd" id="1_4slxp"]
+
+[node name="Actor_Manager" type="Node" unique_id=1532265617]
+script = ExtResource("1_4slxp")

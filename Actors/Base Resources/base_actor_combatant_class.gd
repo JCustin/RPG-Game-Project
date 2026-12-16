@@ -1,6 +1,6 @@
-class_name base_actor_combatant extends StaticBody3D
+class_name base_actor_combatant extends StaticBody2D
 
-@export var sprite : Sprite3D
+@export var sprite : Sprite2D
 
 # the utility of the code below is yet to be seen.
 # perhaps a parent combat manager can handle turn sequence?

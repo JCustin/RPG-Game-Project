@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="combat_room_data" format=3 uid="uid://dspl1gjtfgi75"]
+
+[ext_resource type="Texture2D" uid="uid://d22psv2tgrl32" path="res://WIP Blender/Blender Assets/Stairs/BrickPerimter_UV.png" id="1_d2rbd"]
+[ext_resource type="Script" uid="uid://dafbpvishyicp" path="res://Manager Componenets/Combat/Combat Room/combat_room_data.gd" id="1_yy8h3"]
+
+[resource]
+script = ExtResource("1_yy8h3")
+combat_room_background = ExtResource("1_d2rbd")
+metadata/_custom_type_script = "uid://dafbpvishyicp"

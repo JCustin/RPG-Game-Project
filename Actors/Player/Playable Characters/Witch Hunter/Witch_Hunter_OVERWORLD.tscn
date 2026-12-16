@@ -152,7 +152,7 @@ margin = 0.0
 height = 0.001
 radius = 1.51
 
-[node name="base_player_actor" type="CharacterBody3D" unique_id=623377371 node_paths=PackedStringArray("texture")]
+[node name="Witch_Hunter_OVERWORLD" type="CharacterBody3D" unique_id=623377371 node_paths=PackedStringArray("texture")]
 collision_mask = 6
 script = ExtResource("1_qluhb")
 texture = NodePath("Texture")
