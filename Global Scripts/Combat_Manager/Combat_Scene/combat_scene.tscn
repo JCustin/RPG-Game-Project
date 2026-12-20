@@ -2,12 +2,17 @@
 
 [ext_resource type="Texture2D" uid="uid://dwmfiyu44ab4" path="res://WIP Blender/Blender Assets/Pedestal/textures/Marble Base Color.png" id="1_3mawg"]
 [ext_resource type="Script" uid="uid://cc4xew1ixyhbr" path="res://Global Scripts/Combat_Manager/Combat_Scene/combat_scene_master_logic.gd" id="1_rl0an"]
+[ext_resource type="Script" uid="uid://cg2pc82uh3wxm" path="res://Global Scripts/Combat_Manager/Combat_Scene/battle_controller.gd" id="2_h6qsr"]
 [ext_resource type="Texture2D" uid="uid://bhh0eljy21qx" path="res://Actors/Player/Playable Characters/Witch Hunter/Art/BETA_WitchHunter_Combat_Idle.png" id="3_h6qsr"]
 [ext_resource type="Texture2D" uid="uid://b1ohccewqb351" path="res://Actors/Enemy/Haven Enemies/Brute Hex/Art/Brute_Hex_Combat_Art.png" id="4_j1gh4"]
 
-[node name="Combat_Scene" type="Node2D" unique_id=261056659 node_paths=PackedStringArray("combat_camera")]
+[node name="Combat_Scene" type="Node2D" unique_id=261056659 node_paths=PackedStringArray("combat_camera", "battle_controller")]
 script = ExtResource("1_rl0an")
 combat_camera = NodePath("Combat_Camera")
+battle_controller = NodePath("Battle_Controller")
+
+[node name="Battle_Controller" type="Node" parent="." unique_id=1230085570]
+script = ExtResource("2_h6qsr")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=258586854]
 position = Vector2(-1.0000153, -0.10644531)
@@ -15,6 +20,8 @@ scale = Vector2(1.86875, 1.8646672)
 texture = ExtResource("1_3mawg")
 
 [node name="Combat_Camera" type="Camera2D" parent="." unique_id=1580729715]
+unique_name_in_owner = true
+zoom = Vector2(0.635, 0.635)
 
 [node name="EXAMPLE_Player_Sprite" type="Sprite2D" parent="." unique_id=1510864006]
 visible = false
@@ -28,27 +35,100 @@ texture = ExtResource("4_j1gh4")
 
 [node name="Combat_Logic" type="Node" parent="." unique_id=167328723]
 
-[node name="GUI" type="Control" parent="." unique_id=804325899]
+[node name="Action_GUI" type="Control" parent="." unique_id=716423345]
+unique_name_in_owner = true
+propagate_maximum_size = true
 layout_mode = 3
 anchors_preset = 0
-offset_left = -601.0
-offset_top = -400.0
-offset_right = -561.0
-offset_bottom = -360.0
-scale = Vector2(30.018536, 19.996954)
+offset_left = -913.0
+offset_top = 240.0
+offset_right = -586.0
+offset_bottom = 591.0
 
-[node name="Panel" type="Panel" parent="GUI" unique_id=581562701]
+[node name="Action_Container" type="PanelContainer" parent="Action_GUI" unique_id=240995963]
+unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="Action_Button_Container" type="VBoxContainer" parent="Action_GUI/Action_Container" unique_id=1804003132]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 17
+size_flags_vertical = 17
+alignment = 1
+
+[node name="Attack_Button" type="Button" parent="Action_GUI/Action_Container/Action_Button_Container" unique_id=1525491241]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 17
+size_flags_vertical = 19
+theme_override_font_sizes/font_size = 40
+text = "Attack"
+metadata/Button_ID = 0
+
+[node name="Skill_Button" type="Button" parent="Action_GUI/Action_Container/Action_Button_Container" unique_id=301376439]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 17
+size_flags_vertical = 19
+theme_override_font_sizes/font_size = 40
+text = "Skill"
+metadata/Button_ID = 1
+
+[node name="Item_Button" type="Button" parent="Action_GUI/Action_Container/Action_Button_Container" unique_id=1950980988]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 17
+size_flags_vertical = 19
+theme_override_font_sizes/font_size = 40
+text = "Item"
+metadata/Button_ID = 2
+
+[node name="Flee_Button" type="Button" parent="Action_GUI/Action_Container/Action_Button_Container" unique_id=731085521]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 17
+size_flags_vertical = 19
+theme_override_font_sizes/font_size = 40
+text = "Flee"
+metadata/Button_ID = 3
+
+[node name="Combat_Description_GUI" type="Control" parent="." unique_id=1153637774]
+unique_name_in_owner = true
+layout_mode = 3
+anchor_right = 0.5
+offset_left = -919.0
+offset_top = -606.0
+offset_right = 923.0
+offset_bottom = -502.8421
+grow_horizontal = 2
 metadata/_edit_use_anchors_ = true
 
-[node name="Label" type="Label" parent="GUI/Panel" unique_id=345531737]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 23.0
-theme_override_font_sizes/font_size = 6
-text = "hm"
+[node name="Combat_Description_Panel" type="Panel" parent="Combat_Description_GUI" unique_id=454131250]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 0.7673469
+offset_top = -3.0517578e-05
+offset_bottom = -0.15792847
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="Combat_Description_Text" type="Label" parent="Combat_Description_GUI/Combat_Description_Panel" unique_id=1758998809]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_right = -8.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 32
+metadata/_edit_use_anchors_ = true

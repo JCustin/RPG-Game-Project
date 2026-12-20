@@ -21,10 +21,4 @@ func close_combat_scene():
 	combat_won.emit(enemies_fighting_in_overworld)
 	enemies_fighting_in_overworld = []
 	
-func _input(event: InputEvent) -> void:
-	if event.is_action_pressed("Exit_GUI") and get_child(0) != null:
-		for enemy : base_enemy_actor in enemies_fighting_in_overworld:
-			enemy.queue_free()
-		
-		close_combat_scene()
 		

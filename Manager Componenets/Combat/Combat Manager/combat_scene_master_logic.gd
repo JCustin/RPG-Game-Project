@@ -1,4 +1,4 @@
-class_name combat_scene_master_logic extends Node3D
+class_name combat_scene_master_logic_archive extends Node3D
 
 var combat_camera : Camera3D # external display for Combat Manager to direct
 @export var combat_room : combat_room_master_logic
