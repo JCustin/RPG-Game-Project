@@ -20,3 +20,9 @@ func highlight_target() -> void:
 	highlight_tween.set_loops()
 	highlight_tween.tween_property(current_target.sprite, "modulate", Color("ff0000"), 0.50)
 	highlight_tween.tween_property(current_target.sprite, "modulate", Color("ffffff"), 0.50)
+
+func stop_highlighting_target() -> void:
+	highlight_tween.stop()
+	highlight_tween.tween_property(current_target.sprite, "modulate", Color("ffffff"), 0.50)
+	
+	

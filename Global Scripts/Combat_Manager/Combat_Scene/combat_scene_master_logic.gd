@@ -1,9 +1,9 @@
 class_name combat_scene_master_logic extends Node2D
 
 @export var combat_camera: Camera2D
-@export var battle_controller: Node
 
 @onready var battle_logic : battle_logic_master_logic = battle_logic_master_logic.new()
+@export var battle_controller: battle_controller_logic
 
 var player_combatants : Array[base_player_combatant]
 var enemy_combatants : Array[base_enemy_combatant]
@@ -24,4 +24,6 @@ func custom_battle_initiation(player_party : Array[base_player_actor], enemy_par
 	combat_framer.prepare_combat_initial_framing(player_combatants[0], enemy_combatants[0])
 	var action_button_container: VBoxContainer = $Action_GUI/Action_Container/Action_Button_Container
 	
-	battle_logic.prepare_battle_logic(action_button_container.get_children(), player_combatants, enemy_combatants)
+	battle_logic.prepare_battle_logic(action_button_container.get_children(), player_combatants, enemy_combatants, battle_controller)
+
+	
